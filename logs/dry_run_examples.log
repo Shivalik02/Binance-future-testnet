@@ -1,0 +1,6 @@
+2026-06-11T21:51:27+0530 | INFO | trading_bot | Dry-run order request | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-06-11T21:51:27+0530 | INFO | trading_bot | Dry-run order response | body={'orderId': 'DRY-RUN', 'status': 'VALIDATED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0', 'avgPrice': '0'}
+2026-06-11T21:51:36+0530 | INFO | trading_bot | Dry-run order request | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '120000', 'timeInForce': 'GTC'}
+2026-06-11T21:51:36+0530 | INFO | trading_bot | Dry-run order response | body={'orderId': 'DRY-RUN', 'status': 'VALIDATED', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0', 'avgPrice': '0'}
+2026-06-11T21:51:46+0530 | INFO | trading_bot | Dry-run order request | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '90000', 'timeInForce': 'GTC', 'algoType': 'CONDITIONAL', 'triggerPrice': '90500'}
+2026-06-11T21:51:46+0530 | INFO | trading_bot | Dry-run order response | body={'algoId': 'DRY-RUN', 'status': 'VALIDATED', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_LIMIT', 'executedQty': '0', 'avgPrice': '0'}
